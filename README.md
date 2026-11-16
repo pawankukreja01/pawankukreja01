@@ -12,8 +12,6 @@
 
 ---
 
-### The short version
-
 I'm a **software engineer who enjoys the whole journey**: designing backend systems, shipping intuitive full-stack experiences, and exploring how AI can make products genuinely more useful.
 
 - **Previously:** Software Engineer at **Retrocausal** — worked on Django APIs, Vue.js features, database design, testing, and manufacturing software modules.
